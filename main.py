@@ -2,7 +2,9 @@
 
 Writes a single fixed popup line to /output/entry.txt (or
 $MAKEFUN_OUTPUT_DIR/entry.txt). Standard library only, deterministic,
-no network, no clock, no randomness.
+no network, no clock, no randomness. The line is a fake OS update
+popup: a ticket queue you would lose, unsaved tabs, a cosmetic
+"rounded the O" changelog, and two buttons that both cost you.
 """
 
 import os
